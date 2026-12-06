@@ -7,8 +7,8 @@ Repository storing Laboratory Exercises **1 through 7** for **CSST106: Perceptio
 | Activity | Topic | Folder | Status |
 | :--- | :--- | :--- | :--- |
 | Laboratory Exercise No. 1 | Image Manipulation (Introduction to Computer Vision) | [`lab1/`](lab1/) | Completed |
-| Laboratory Exercise No. 2 | *Pending* | [`lab2/`](lab2/) | Placeholder |
-| Laboratory Exercise No. 3 | *Pending* | [`lab3/`](lab3/) | Placeholder |
+| Laboratory Exercise No. 2 | Edge Detection Technique (Sobel & Canny) | [`lab2/`](lab2/) | Completed |
+| Laboratory Exercise No. 3 | Histogram Equalization and Contrast Adjustment | [`lab3/`](lab3/) | Completed |
 | Laboratory Exercise No. 4 | *Pending* | [`lab4/`](lab4/) | Placeholder |
 | Laboratory Exercise No. 5 | *Pending* | [`lab5/`](lab5/) | Placeholder |
 | Laboratory Exercise No. 6 | *Pending* | [`lab6/`](lab6/) | Placeholder |
